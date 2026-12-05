@@ -26,11 +26,13 @@ npx skills add alchaincyf/huashu-motion
 
 </div>
 
+> 🌐 **Official Guide, Examples & Quick Install**: [English Guide →](https://www.huasheng.ai/en/skills/huashu-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-motion) | [中文指南 →](https://www.huasheng.ai/skills/huashu-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-motion)
+
 ---
 
 ## See it
 
-Every animation in this README was made with huashu-motion. The clip above opens the 53-second film it made about itself. 👉 [Download the full film (MP4, with sound)](https://github.com/alchaincyf/huashu-motion/releases/latest); the full Grok Bot, huashu-design, DeepSeek and Claude Duet films are on the same page (Grok Bot and Claude Duet are unofficial fan films).
+Every animation in this README was made with huashu-motion. The clip above opens the 53-second film it made about itself. 👉 [Download the full film (MP4, with sound)](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.2.0); the full Grok Bot, huashu-design, DeepSeek and Claude Duet films are on the same page (Grok Bot and Claude Duet are unofficial fan films).
 
 ### Point at the frame
 
@@ -71,7 +73,7 @@ This 22-second film was made with Claude Code running on DeepSeek V4.1 Flash (th
 
 <img src="docs/media/claude-duet.gif" alt="Claude Duet fan film: the pixel Claude Code mascot waits in a terminal, bursts and gathers into the Duet icon, a notification comes to you first, and at night one continuous line runs through your apps doing the work" width="100%" />
 
-Made the day Anthropic launched Claude Duet, 29 seconds, in English. The pixel Claude Code waits in the terminal for your keystroke; turned into Duet, it comes to you first and keeps working while you sleep. Full film on the [Release page](https://github.com/alchaincyf/huashu-motion/releases/latest).
+Made the day Anthropic launched Claude Duet, 29 seconds, in English. The pixel Claude Code waits in the terminal for your keystroke; turned into Duet, it comes to you first and keeps working while you sleep. Full film on the [Release page](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.2.0).
 
 ---
 

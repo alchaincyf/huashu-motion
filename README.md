@@ -26,11 +26,13 @@ npx skills add alchaincyf/huashu-motion
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/huashu-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-motion) ｜ [English Guide →](https://www.huasheng.ai/en/skills/huashu-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-motion)
+
 ---
 
 ## 看效果
 
-这篇README里的每一段动画都是huashu-motion做的。上面那段取自它给自己做的53秒发布片，👉 [下载完整发布片（MP4，带声音）](https://github.com/alchaincyf/huashu-motion/releases/latest)，下面Grok Bot（非官方）、huashu-design、DeepSeek、Claude Duet（非官方）这几支的完整版也在同一个页面。
+这篇README里的每一段动画都是huashu-motion做的。上面那段取自它给自己做的53秒发布片，👉 [下载完整发布片（MP4，带声音）](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.2.0)，下面Grok Bot（非官方）、huashu-design、DeepSeek、Claude Duet（非官方）这几支的完整版也在同一个页面。
 
 ### 指着画面改
 
@@ -71,7 +73,7 @@ Grok Bot（粉丝自制，非官方）· 30秒：傍晚交代任务，夜里几�
 
 <img src="docs/media/claude-duet.gif" alt="Claude Duet粉丝片：像素小人Claude Code在终端里等你敲键，炸散后收拢成Duet的图标，通知先来找你，入夜后一条连笔线穿过各个应用替你把活干完" width="100%" />
 
-Anthropic发布Claude Duet当天做的，29秒英文版。像素小人Claude Code在终端里等你敲键，变形成Duet以后主动来找你，你睡着了它接着干。完整版在[Release页面](https://github.com/alchaincyf/huashu-motion/releases/latest)。
+Anthropic发布Claude Duet当天做的，29秒英文版。像素小人Claude Code在终端里等你敲键，变形成Duet以后主动来找你，你睡着了它接着干。完整版在[Release页面](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.2.0)。
 
 ---
 
